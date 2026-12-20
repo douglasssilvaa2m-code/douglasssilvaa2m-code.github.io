@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.douglasssilvaa2m_code.twa",
+      "sha256_cert_fingerprints": ["BB:98:30:D3:E7:36:31:0C:36:8E:48:66:05:3D:F2:C5:5D:DC:25:E4:E2:61:9B:3C:93:B0:45:52:5C:50:7A:5C"]
+    }
+  }
+]
